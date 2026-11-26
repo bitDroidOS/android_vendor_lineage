@@ -1,0 +1,11 @@
+// SPDX-FileCopyrightText: bitDroid
+// SPDX-License-Identifier: Apache-2.0
+// bitClips (cashhwocky/bitClips), preinstalled in bitDroid.
+android_app_import {
+    name: "bitClips",
+    apk: "bitClips.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: { enabled: false },
+}

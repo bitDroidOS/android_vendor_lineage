@@ -365,3 +365,6 @@ PRODUCT_PACKAGES += bitFocus
 
 # bitDroid: bitTube
 PRODUCT_PACKAGES += bitTube
+
+# bitDroid: bitClips
+PRODUCT_PACKAGES += bitClips
