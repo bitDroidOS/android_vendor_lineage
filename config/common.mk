@@ -362,3 +362,6 @@ PRODUCT_PACKAGES += bitLMP
 
 # bitDroid: bitFocus
 PRODUCT_PACKAGES += bitFocus
+
+# bitDroid: bitTube
+PRODUCT_PACKAGES += bitTube
