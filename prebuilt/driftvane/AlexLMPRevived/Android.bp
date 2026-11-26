@@ -1,0 +1,11 @@
+// SPDX-FileCopyrightText: bitDroid
+// SPDX-License-Identifier: Apache-2.0
+// AlexLMPRevived (cashhwocky/AlexLMPRevived), preinstalled in bitDroid.
+android_app_import {
+    name: "AlexLMPRevived",
+    apk: "AlexLMPRevived.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: { enabled: false },
+}

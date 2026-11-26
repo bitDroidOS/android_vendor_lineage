@@ -371,3 +371,6 @@ PRODUCT_PACKAGES += bitClips
 
 # bitDroid: bitPrecip
 PRODUCT_PACKAGES += bitPrecip
+
+# bitDroid: AlexLMPRevived
+PRODUCT_PACKAGES += AlexLMPRevived
