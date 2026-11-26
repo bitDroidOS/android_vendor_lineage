@@ -380,3 +380,7 @@ PRODUCT_COPY_FILES += vendor/lineage/prebuilt/driftvane/bitdroid-power.xml:$(TAR
 
 # bitDroid: first-boot permissions for its own apps
 PRODUCT_COPY_FILES += vendor/lineage/prebuilt/driftvane/bitdroid-permissions.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/bitdroid-permissions.xml
+
+# bitDroid live wallpaper (Living Bloom)
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.config.wallpaper_component=org.driftvane.launcher/org.driftvane.launcher.BloomLiveWallpaper

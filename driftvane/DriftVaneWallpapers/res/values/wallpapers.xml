@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="partner_wallpapers" translatable="false">
+        <item>bitdroid_liquid_aurora</item>
+        <item>bitdroid_deep_current</item>
+        <item>bitdroid_obsidian</item>
+        <item>bitdroid_graphite_bits</item>
         <item>bitdroid_midnight_clover</item>
         <item>bitdroid_petal_bloom</item>
         <item>bitdroid_cookie_field</item>
