@@ -374,3 +374,6 @@ PRODUCT_PACKAGES += bitPrecip
 
 # bitDroid: AlexLMPRevived
 PRODUCT_PACKAGES += AlexLMPRevived
+
+# bitDroid: never battery-restrict its own apps
+PRODUCT_COPY_FILES += vendor/lineage/prebuilt/driftvane/bitdroid-power.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/bitdroid-power.xml

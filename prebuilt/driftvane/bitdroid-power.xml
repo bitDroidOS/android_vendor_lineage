@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bitDroid: its own apps are never battery-restricted, so media and widget controls always reach them -->
+<config>
+    <allow-in-power-save package="org.driftvane.launcher" />
+    <allow-in-power-save package="org.lineageos.faceunlock" />
+</config>
