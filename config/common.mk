@@ -356,3 +356,6 @@ PRODUCT_COPY_FILES += \
 # bitDroid: Google apps built in (without Google setup)
 WITH_GMS := true
 $(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
+
+# bitDroid: bitLMP
+PRODUCT_PACKAGES += bitLMP
