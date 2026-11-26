@@ -368,3 +368,6 @@ PRODUCT_PACKAGES += bitTube
 
 # bitDroid: bitClips
 PRODUCT_PACKAGES += bitClips
+
+# bitDroid: bitPrecip
+PRODUCT_PACKAGES += bitPrecip
