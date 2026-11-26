@@ -354,3 +354,7 @@ PRODUCT_COPY_FILES += \
     vendor/lineage/driftvane/sounds/bitDroid_Pop.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/bitDroid_Pop.ogg \
     vendor/lineage/driftvane/sounds/bitDroid_Charge.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/bitDroid_Charge.ogg \
     vendor/lineage/driftvane/sounds/bitDroid_Sunrise.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/alarms/bitDroid_Sunrise.ogg
+
+# bitDroid: Google apps built in (without Google setup)
+WITH_GMS := true
+$(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
