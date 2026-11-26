@@ -310,7 +310,7 @@ include vendor/lineage/config/version.mk
 
 # DriftVaneOS: preinstalled apps
 PRODUCT_PACKAGES += \
-    AlexLMP \
+    bitLMP \
     DriftHome
 
 # DriftVaneOS: Forlorn status bar icons (by DrDisagree, via crDroid)
@@ -340,8 +340,6 @@ PRODUCT_PACKAGES += bitMessages
 # bitDroid: bitDialer
 PRODUCT_PACKAGES += bitDialer
 
-# bitDroid: AlexLMP
-PRODUCT_PACKAGES += AlexLMP
 
 
 # bitDroid: bitMaps
