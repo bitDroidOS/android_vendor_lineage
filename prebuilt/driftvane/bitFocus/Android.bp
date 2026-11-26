@@ -1,0 +1,11 @@
+// SPDX-FileCopyrightText: bitDroid
+// SPDX-License-Identifier: Apache-2.0
+// bitFocus (cashhwocky/bitFocus), preinstalled in bitDroid.
+android_app_import {
+    name: "bitFocus",
+    apk: "bitFocus.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: { enabled: false },
+}
