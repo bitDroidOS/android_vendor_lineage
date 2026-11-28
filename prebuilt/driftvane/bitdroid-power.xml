@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- bitDroid: its own apps are never battery-restricted, so media and widget controls always reach them -->
 <config>
+    <allow-in-power-save package="com.alexlmp.app.revived" />
+    <allow-in-power-save package="com.bitdroid.clips" />
+    <allow-in-power-save package="com.bitdroid.dialer" />
+    <allow-in-power-save package="com.cashhwocky.bitfocus" />
+    <allow-in-power-save package="com.bitdroid.keys2" />
+    <allow-in-power-save package="com.alexlmp.app" />
+    <allow-in-power-save package="com.bitdroid.maps" />
+    <allow-in-power-save package="com.bitdroid.messages" />
+    <allow-in-power-save package="com.bitdroid.precip" />
+    <allow-in-power-save package="com.bitdroid.tube" />
+    <allow-in-power-save package="org.driftvane.launcher" />
     <allow-in-power-save package="org.driftvane.launcher" />
     <allow-in-power-save package="org.lineageos.faceunlock" />
 </config>
