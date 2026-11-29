@@ -6,7 +6,6 @@
     <allow-in-power-save package="com.bitdroid.dialer" />
     <allow-in-power-save package="com.cashhwocky.bitfocus" />
     <allow-in-power-save package="com.bitdroid.keys2" />
-    <allow-in-power-save package="com.alexlmp.app" />
     <allow-in-power-save package="com.bitdroid.maps" />
     <allow-in-power-save package="com.bitdroid.messages" />
     <allow-in-power-save package="com.bitdroid.precip" />
