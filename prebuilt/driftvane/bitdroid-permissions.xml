@@ -26,11 +26,6 @@
         <permission name="android.permission.READ_MEDIA_AUDIO" fixed="false" />
         <permission name="android.permission.READ_MEDIA_IMAGES" fixed="false" />
     </exception>
-    <exception package="com.alexlmp.app">
-        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
-        <permission name="android.permission.READ_MEDIA_AUDIO" fixed="false" />
-        <permission name="android.permission.READ_MEDIA_IMAGES" fixed="false" />
-    </exception>
     <exception package="com.bitdroid.maps">
         <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
         <permission name="android.permission.READ_MEDIA_AUDIO" fixed="false" />
