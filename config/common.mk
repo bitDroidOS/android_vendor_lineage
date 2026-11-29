@@ -310,7 +310,7 @@ include vendor/lineage/config/version.mk
 
 # DriftVaneOS: preinstalled apps
 PRODUCT_PACKAGES += \
-    bitLMP \
+ \
     DriftHome
 
 # DriftVaneOS: Forlorn status bar icons (by DrDisagree, via crDroid)
@@ -357,8 +357,6 @@ PRODUCT_COPY_FILES += \
 WITH_GMS := true
 $(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
 
-# bitDroid: bitLMP
-PRODUCT_PACKAGES += bitLMP
 
 # bitDroid: bitFocus
 PRODUCT_PACKAGES += bitFocus

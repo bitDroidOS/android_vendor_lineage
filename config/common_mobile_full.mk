@@ -14,7 +14,7 @@ PRODUCT_PACKAGES += \
     Recorder \
     Seedvault
 
-# DriftVaneOS: bitLMP is the music app, so Twelve is left out
+# DriftVaneOS: is the music app, so Twelve is left out
 
 ifneq ($(PRODUCT_NO_CAMERA),true)
 PRODUCT_PACKAGES += \
