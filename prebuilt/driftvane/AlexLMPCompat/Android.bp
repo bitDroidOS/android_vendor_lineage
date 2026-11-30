@@ -1,4 +1,7 @@
-// bitDroid: AlexLMP was renamed bitLMP; this empty module keeps old references building
+// bitDroid: bitLMP/AlexLMP were removed; these empty modules keep old references building
 phony {
     name: "AlexLMP",
+}
+phony {
+    name: "bitLMP",
 }
